@@ -14,7 +14,7 @@ booker={
     'email':input("Email: "),
     'contact':input("Contact: "),
 }
-#Taking preferance
+#The program below runs if the user chooses gender as Male 'M'.
 if booker['gender']=="M":
     prompt=f"\n\n\n\n----------Hello, Mr.{booker['firstname'].title()} {booker['surname'].title()}, welcome to the Continental Hotel."
     prompt+=f"\n----------Please tell us your preference, Mr.{booker['surname'].title()}"
@@ -124,7 +124,7 @@ if booker['gender']=="M":
 
     
     
-
+#The program below runs if the user chooses gender as female 'F'.
     
         
 if booker['gender']=="F":
