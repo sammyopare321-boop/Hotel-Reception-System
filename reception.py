@@ -111,9 +111,9 @@ if booker['gender']=="M":
             bill=ngts*1200
         
                 
-            print("\nprocessing booking.......\n\n-------------------------")
-            print(f"Total Cost: ${bill}.00")
-            print("-------------------------")
+        print("\nprocessing booking.......\n\n-------------------------")
+        print(f"Total Cost: ${bill}.00")
+        print("-------------------------")
     elif confirm=='N':
         print(".....Booking cancelled")
     else:
@@ -152,7 +152,7 @@ if booker['gender']=="F":
         prompt2+="\n----------select either 1,2,3,4 from Rooms Available"
         invalidRoomPrompt=input(prompt)
         
-    mealprompt="----------Would you prefer any meal during your stay"
+    mealprompt="----------Would you prefer any meal during your stay?"
     mealprompt+="\n----------Enter Y=yes/N=no: "
     meal=input(mealprompt)
     if meal=="Y":
@@ -222,9 +222,9 @@ if booker['gender']=="F":
             bill=ngts*1200
              
                      
-            print("\nprocessing booking.......\n\n-------------------------")
-            print(f"Total Cost: ${bill}.00")
-            print("-------------------------")
+        print("\nprocessing booking.......\n\n-------------------------")
+        print(f"Total Cost: ${bill}.00")
+        print("-------------------------")
     elif confirm=='N':
         print(".....Booking cancelled")
     else:
