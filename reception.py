@@ -29,12 +29,16 @@ if booker['gender']=="M":
     prompt2=input("----------Please select a room____1,2,3,4____: ")
     if prompt2=="1":
         print(f"You have selected {rooms[0]}.")
+        roomAddress="Classic Room"
     elif prompt2=="2":
         print(f"You have selected {rooms[1]}.")
+        roomAddress="Scandinavian Room"
     elif prompt2=="3":
         print(f"You have selected {rooms[2]}.")
+        roomAddress="Luxury Room"
     elif prompt2=="4":
         print(f"You have selected {rooms[3]}.")
+        roomAddress="Royal Room"
     else:
         prompt2="Invalid room selected"
         prompt2+="\n----------select either 1,2,3,4 from Rooms Available"
@@ -99,8 +103,8 @@ if booker['gender']=="M":
     print(f"-{premiumServiceList['serviceTwo'].title()}")
 
 
-    confirm=input("Do you wish to process this booking? Y=yes/N=no: ")
-    if confirm=='Y':
+    confirm=input("Do you wish to process this booking? Y=yes/N=no: ")     #bill=cost of room*number of nights
+    if confirm=='Y':                                                       #Calculating person's bill
         if prompt2=="1":
             bill=ngts*500
         elif prompt2=="2":
@@ -114,13 +118,26 @@ if booker['gender']=="M":
         print("\nprocessing booking.......\n\n-------------------------")
         print(f"Total Cost: ${bill}.00")
         print("-------------------------")
+        if booker['gender']=='M': #Generating Receipt
+            genderaddress="Mr"
+        else: 
+            genderaddress="Mrs"
+        print("_______RECEIPT_______")
+        print(f"Name: {genderaddress}. {booker['firstname']} {booker['othernames']} {booker['surname']}")
+        print(f"Room: {roomAddress}")
+        print(f"Meal Schedule: {mealSelected}")
+        print(f"Nights: {ngts} nights")
     elif confirm=='N':
         print(".....Booking cancelled")
     else:
         print("Invalid Response")
 
-    #Calculating person's bill
-    #bill=cost of room*number of nights
+
+
+
+    #Room number generation will come soon
+
+
 
     
     
@@ -141,12 +158,16 @@ if booker['gender']=="F":
     prompt2=input("----------Please select a room____1,2,3,4____: ")
     if prompt2=="1":
         print(f"You have selected {rooms[0]}.")
+        roomAddress="Claasic Room"
     elif prompt2=="2":
         print(f"You have selected {rooms[1]}.")
+        roomAddress="Scandinavian Room"
     elif prompt2=="3":
         print(f"You have selected {rooms[2]}.")
+        roomAddress="Luxury Room"
     elif prompt2=="4":
         print(f"You have selected {rooms[3]}.")
+        roomAddress="Royal Room"
     else:
         prompt2="Invalid room selected"
         prompt2+="\n----------select either 1,2,3,4 from Rooms Available"
@@ -210,8 +231,8 @@ if booker['gender']=="F":
     print(f"-{premiumServiceList['serviceTwo'].title()}")
 
 
-    confirm=input("Do you wish to process this booking? Y=yes/N=no: ")
-    if confirm=='Y':
+    confirm=input("Do you wish to process this booking? Y=yes/N=no: ")       #Calculating person's bill
+    if confirm=='Y':                                                         #bill=cost of room*number of nights
         if prompt2=="1":
             bill=ngts*500
         elif prompt2=="2":
@@ -225,10 +246,26 @@ if booker['gender']=="F":
         print("\nprocessing booking.......\n\n-------------------------")
         print(f"Total Cost: ${bill}.00")
         print("-------------------------")
+        if booker['gender']=='M':           #Printing out Receipt
+            genderaddress="Mr"              #Fullname, room, meal schedule,, nights.
+        else:
+            genderaddress="Mrs"
+        print("_______RECEIPT_______")
+        print(f"Name: {genderaddress}. {booker['firstname']} {booker['othernames']} {booker['surname']}")
+        print(f"Room: {roomAddress}")
+        print(f"Meal Schedule: {mealSelected}")
+        print(f"Nights: {ngts} nights")
     elif confirm=='N':
         print(".....Booking cancelled")
     else:
         print("Invalid Response")
      
-         #Calculating person's bill
-         #bill=cost of room*number of nights
+        
+         
+
+#Room number generation will come soon
+
+
+
+
+
