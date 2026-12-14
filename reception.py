@@ -127,6 +127,7 @@ if booker['gender']=="M":
         print(f"Room: {roomAddress}")
         print(f"Meal Schedule: {mealSelected}")
         print(f"Nights: {ngts} nights")
+        print(F"Bill: {bill}.00 cedis")
     elif confirm=='N':
         print(".....Booking cancelled")
     else:
@@ -255,6 +256,7 @@ if booker['gender']=="F":
         print(f"Room: {roomAddress}")
         print(f"Meal Schedule: {mealSelected}")
         print(f"Nights: {ngts} nights")
+        print(F"Bill: {bill}.00 cedis")
     elif confirm=='N':
         print(".....Booking cancelled")
     else:
